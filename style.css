@@ -1,0 +1,206 @@
+/* Start Global Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.debug {
+  outline: 1px solid rgb(0, 255, 85);
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+.center-ul-li-start {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+
+.center-ul-li-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* End Global Styles */
+
+/* Start Nav Section */
+nav ul li span {
+  font-weight: 600;
+  color: white  ;
+}
+
+nav ul.navbar-nav {
+  height: 100%;
+}
+
+nav ul li {
+  height: 100%;
+}
+
+nav ul li a {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 10px 15px;
+}
+
+nav ul li:hover:not(:first-child) {
+  background-color: white;
+}
+
+nav ul li:hover:not(:first-child) span {
+  color: black  ;
+}
+
+nav ul li:first-child a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #3a4b5339;
+}
+
+nav ul li:hover:first-child {
+  background-color: #3a4b53  ;
+}
+
+.notification-badge {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background-color: #4CAF50;
+  color: white  ;
+  font-size: 10px;
+  font-weight: bold;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* End Nav Section */
+
+/* Start Left Section */
+
+.list ul li span:first-child {
+  color: #607d8b  ;
+}
+
+/*Start My Section*/
+.hover-effect-my ul li:hover {
+  background-color: #ccc;
+  color: #000;
+}
+
+.close-model-left {
+  cursor: pointer;
+  color: #000  ;
+  width: 30px;
+  height: 30px;
+  padding-left: 10.5px;
+  background-color: #becbd2  ;
+}
+
+.close-model-left:hover {
+  color: #000  ;
+  background-color: #ccc  ;
+}
+
+/* End Left Section */
+.btn-hover-effect {
+  color: #fff  ;
+  background-color: #607d8b  
+}
+
+.btn-hover-effect:hover {
+  color: #000  ;
+  background-color: #ccc  ;
+}
+
+.info {
+  color: #000  ;
+  background-color: #dfe5e8  ;
+  cursor: pointer;
+}
+
+.info:hover {
+  color: #000  ;
+  background-color: #ccc  ;
+}
+
+.hover-true {
+  color: #fff  ;
+  background-color: #4CAF50  ;
+}
+
+.hover-true:hover {
+  color: #000  ;
+  background-color: #ccc  ;
+}
+
+.hover-false {
+  color: #fff  ;
+  background-color: #f44336  ;
+}
+
+.hover-false:hover {
+  color: #000  ;
+  background-color: #ccc  ;
+}
+
+/* Start Post Cards Section */
+.btn-like {
+  color: #fff  ;
+  background-color: #2196F3  ;
+}
+
+.btn-like:hover {
+  color: #000  ;
+  background-color: #ccc  ;
+}
+
+.btn-comment {
+  color: #fff  ;
+  background-color: #3e4c54  ;
+}
+
+.btn-comment:hover {
+  color: #000  ;
+  background-color: #ccc  ;
+}
+
+/* End Post Cards Section */
+
+/* Start Footer Section */
+footer {
+  background-color: #4d636f;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+
+.footer-bottom a {
+  color: #8bc34a;
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  text-decoration: underline;
+}
+
+/* End Footer Section */
+
+/*JS CLOSE  */
+
+.model-close{
+  display: none !important;
+}
